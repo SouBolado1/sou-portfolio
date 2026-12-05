@@ -60,6 +60,16 @@ JavaScript is off, so keep the two in sync. Thousands are separated with dots
 **Adding a sixth case study** — copy an existing folder under `work/`, rename it,
 edit the copy, then add a card to the work grid in `index.html`.
 
+**Community case studies** — the homepage has a second section, *Community
+building* (`#community`), for Discord and community work. Its pages live under
+`community/<name>/` and link back to `index.html#community`. The section stays
+hidden until it holds at least one card, so it never shows up empty. Use
+`cs-hero--discord` on the hero for Discord's colour, or the client's brand class.
+
+**Dropping in material** — put screenshots and notes for a new case study in
+`_incoming/`. That folder is ignored by git, so nothing in it goes live until
+it's been placed into a page.
+
 ## Notes on the assets
 
 The design handoff shipped 254 images; 116 are actually used and only those were

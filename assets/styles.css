@@ -208,6 +208,17 @@ a:hover { color: var(--color-text); }
   border-bottom: 1px solid var(--color-text);
 }
 .work__head h2 { letter-spacing: .01em; }
+.work__label {
+  font: 500 11px/1 var(--font-body);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--color-text) 50%, transparent);
+}
+
+.work + .work { padding-top: 60px; }
+
+/* An empty section never shows: recruiters should not see a heading with nothing under it. */
+.work:not(:has(.work-card)) { display: none; }
 
 .work-grid {
   display: grid;
@@ -296,6 +307,7 @@ a:hover { color: var(--color-text); }
 
 .cs-hero--mexc   { --brand-rgb: 47, 107, 255; }
 .cs-hero--mantle { --brand-rgb: 62, 232, 176; }
+.cs-hero--discord { --brand-rgb: 88, 101, 242; }
 
 .cs-hero__content {
   position: relative;
