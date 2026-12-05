@@ -81,3 +81,7 @@ handoff zip if you ever need them back.
 
 Vercel is connected to the GitHub repo. Every push to `main` deploys
 automatically; pull requests get their own preview URL.
+
+## Updating styles
+
+When you change `assets/styles.css`, bump the `?v=` number on the stylesheet link in every `index.html` so returning visitors get the new styles instead of a cached copy.
