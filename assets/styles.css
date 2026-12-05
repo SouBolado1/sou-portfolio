@@ -532,6 +532,9 @@ a:hover { color: var(--color-text); }
   text-transform: uppercase;
   margin-top: 9px;
 }
+.figure__link { display: block; border-radius: 10px; transition: opacity .2s ease, transform .2s ease; }
+.figure__link:hover, .figure__link:focus-visible { opacity: .85; transform: translateY(-2px); }
+.figure figcaption a:hover { text-decoration: underline; }
 .figure--pad { padding: 26px; display: grid; place-items: center; }
 .figure--pad img { width: min(280px, 100%); }
 
